@@ -9,7 +9,6 @@
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
-
 ## 📌 Project Overview
 
 **SumeraBot** is a fully functional **Rule-Based AI Chatbot** built as Project 1 of the DecodeLabs Artificial Intelligence Industrial Training Program (Batch 2026). This project demonstrates the foundational concepts of AI — specifically **control flow, decision-making logic, and the IPO (Input-Process-Output) model** — without using any machine learning or neural networks.
